@@ -29,7 +29,7 @@ The app version is the Android `versionName`; the number in parentheses is the
 | Property | Value |
 | --- | --- |
 | Version | **1.1.4 (6)** |
-| APK | `dist/UnionTV-1.1.4.apk` |
+| APK | `app/build/outputs/apk/release/app-release.apk` |
 | Size | 80,399 bytes (78.5 KiB) |
 | SHA-256 | `3008043f871dac8b9648b60b4ff3084632a39c5888a7348edc46131e19475e5b` |
 | Tested device | TCL UnionTV, Android 9 (API 28), ARMv7, 1280×720 |
@@ -73,7 +73,7 @@ See [docs/QA.md](docs/QA.md). No known errors were observed on the recorded
 
 | Asset | Path |
 | --- | --- |
-| APK | `dist/UnionTV-1.1.4.apk` |
+| APK | `app/build/outputs/apk/release/app-release.apk` |
 | Launch film | `docs/launch/uniontv-launch-15s.mp4` |
 | Launch poster | `docs/launch/uniontv-launch-poster.png` |
 | Screenshot gallery | `docs/SCREENSHOTS.md` |

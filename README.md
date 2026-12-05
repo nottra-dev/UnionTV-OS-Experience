@@ -111,7 +111,7 @@ actually installed on the television, with real labels and real icons.
 
 ```bash
 adb connect <tv-ip>:5555        # only if ADB is already enabled on the TV
-adb install -r dist/UnionTV-1.1.4.apk
+adb install -r app/build/outputs/apk/release/app-release.apk
 ```
 
 Current release: [UnionTV-1.1.4.apk](https://github.com/nottra-dev/UnionTV-OS-Experience/releases/download/v1.1.4/UnionTV-1.1.4.apk) — **80,399 bytes** — SHA-256
