@@ -3,9 +3,9 @@
 A lightweight, premium home experience for Android TV, built natively for the
 TCL UnionTV (Android 9, ARMv7, 720p, 1.4 GB RAM).
 
-**Designed & Developed by Ahsen Kurtoski.**
+**Designed & Developed by Nottra.**
 
-[![Release checks](https://github.com/AhsenKurtoski/UnionTV-OS-Experience/actions/workflows/release-check.yml/badge.svg)](https://github.com/AhsenKurtoski/UnionTV-OS-Experience/actions/workflows/release-check.yml)
+[![Release checks](https://github.com/nottra-dev/UnionTV-OS-Experience/actions/workflows/release-check.yml/badge.svg)](https://github.com/nottra-dev/UnionTV-OS-Experience/actions/workflows/release-check.yml)
 
 ![Home screen](docs/audit/v114-home.png)
 
@@ -28,10 +28,10 @@ regeneration steps: [docs/launch/README.md](docs/launch/README.md).
 ### Release v1.1.4
 
 The signed APK and the redacted launch assets are attached to
-**[GitHub release v1.1.4](https://github.com/AhsenKurtoski/UnionTV-OS-Experience/releases/tag/v1.1.4)**:
-[APK](https://github.com/AhsenKurtoski/UnionTV-OS-Experience/releases/download/v1.1.4/UnionTV-1.1.4.apk) ·
-[launch film](https://github.com/AhsenKurtoski/UnionTV-OS-Experience/releases/download/v1.1.4/uniontv-launch-15s.mp4) ·
-[poster](https://github.com/AhsenKurtoski/UnionTV-OS-Experience/releases/download/v1.1.4/uniontv-launch-poster.png).
+**[GitHub release v1.1.4](https://github.com/nottra-dev/UnionTV-OS-Experience/releases/tag/v1.1.4)**:
+[APK](https://github.com/nottra-dev/UnionTV-OS-Experience/releases/download/v1.1.4/UnionTV-1.1.4.apk) ·
+[launch film](https://github.com/nottra-dev/UnionTV-OS-Experience/releases/download/v1.1.4/uniontv-launch-15s.mp4) ·
+[poster](https://github.com/nottra-dev/UnionTV-OS-Experience/releases/download/v1.1.4/uniontv-launch-poster.png).
 Release notes, checksums and the tested matrix are on the release page.
 
 ### Documentation
@@ -114,7 +114,7 @@ adb connect <tv-ip>:5555        # only if ADB is already enabled on the TV
 adb install -r dist/UnionTV-1.1.4.apk
 ```
 
-Current release: [UnionTV-1.1.4.apk](https://github.com/AhsenKurtoski/UnionTV-OS-Experience/releases/download/v1.1.4/UnionTV-1.1.4.apk) — **80,399 bytes** — SHA-256
+Current release: [UnionTV-1.1.4.apk](https://github.com/nottra-dev/UnionTV-OS-Experience/releases/download/v1.1.4/UnionTV-1.1.4.apk) — **80,399 bytes** — SHA-256
 `3008043f871dac8b9648b60b4ff3084632a39c5888a7348edc46131e19475e5b`.
 
 ### On the television
@@ -139,7 +139,7 @@ The launcher is registered for `ACTION_MAIN` + `CATEGORY_HOME` and
 
    ```bash
    adb shell cmd package set-home-activity \
-     com.ahsenkurtoski.uniontvos/com.ahsenkurtoski.uniontvos.MainActivity
+     com.nottra-dev.uniontvos/com.nottra-dev.uniontvos.MainActivity
    ```
 
 On the reference TV UnionTV is now the only Home candidate for user 0; the
@@ -196,7 +196,7 @@ adb shell am start -n com.google.android.tvlauncher/.MainActivity
 ### Uninstall
 
 ```bash
-adb uninstall com.ahsenkurtoski.uniontvos
+adb uninstall com.nottra-dev.uniontvos
 ```
 
 Uninstalling removes the app and its preferences. If the Google TV launcher is
@@ -267,7 +267,7 @@ repository.
 ## Project structure
 
 ```
-app/src/main/java/com/ahsenkurtoski/uniontvos/
+app/src/main/java/com/nottra-dev/uniontvos/
   MainActivity.java          single activity, screen stack, key handling
   core/AppEntry.java         one launchable application
   core/AppRepository.java    package discovery, icon cache, favourites, launch
@@ -354,4 +354,4 @@ Independent customisation project. **Not affiliated with, endorsed by or
 connected to TCL, Google or any application vendor.** All application names,
 icons and trademarks belong to their respective owners.
 
-Designed & Developed by **Ahsen Kurtoski**.
+Designed & Developed by **Nottra**.
