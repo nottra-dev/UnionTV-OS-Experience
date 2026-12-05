@@ -139,7 +139,7 @@ The launcher is registered for `ACTION_MAIN` + `CATEGORY_HOME` and
 
    ```bash
    adb shell cmd package set-home-activity \
-     com.nottra.uniontvos/com.nottra.uniontvos.MainActivity
+     com.nottra-dev.uniontvos/com.nottra-dev.uniontvos.MainActivity
    ```
 
 On the reference TV UnionTV is now the only Home candidate for user 0; the
@@ -196,7 +196,7 @@ adb shell am start -n com.google.android.tvlauncher/.MainActivity
 ### Uninstall
 
 ```bash
-adb uninstall com.nottra.uniontvos
+adb uninstall com.nottra-dev.uniontvos
 ```
 
 Uninstalling removes the app and its preferences. If the Google TV launcher is
@@ -267,7 +267,7 @@ repository.
 ## Project structure
 
 ```
-app/src/main/java/com/nottra/uniontvos/
+app/src/main/java/com/nottra-dev/uniontvos/
   MainActivity.java          single activity, screen stack, key handling
   core/AppEntry.java         one launchable application
   core/AppRepository.java    package discovery, icon cache, favourites, launch
